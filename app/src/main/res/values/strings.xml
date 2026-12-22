@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BolhaIA</string>
+    <string name="accessibility_service_description">Permite que a bolha translúcida leia e substitua o texto quando você a arrasta sobre uma mensagem.</string>
+</resources>
