@@ -21,7 +21,7 @@ data class AiResult(
 
 class GeminiRepository(
     // Aponte para a URL publicada do seu backend (ex.: https://seu-app.run.app/api/assistant)
-    private val endpointUrl: String = "https://SEU_BACKEND_URL/api/assistant"
+    private val endpointUrl: String = "https://bolhaia.ai.studio/api/assistant"
 ) {
 
     suspend fun processText(
